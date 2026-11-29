@@ -349,7 +349,7 @@
    "locked_at": null,
    "lock": true,
    "team_side": "home",
-   "line_note": "Jaguars team total. The odds feed does not carry team totals, so this is graded at the line as submitted. The note says \"Jaguars TT 31.5\" with no over or under; loaded as over until confirmed."
+   "line_note": "Jaguars team total. The odds feed does not carry team totals, so this is graded at the line as submitted. Over confirmed by the commissioner."
   },
   {
    "player": "tally",
@@ -886,7 +886,5 @@
   "raw_file": "data/raw/2026-w12-midnight.json",
   "note": "Picks were loaded after the midnight lock from the note; games still to play use the midnight DraftKings snapshot, games already kicked off use the line as submitted."
  },
- "needs_review": [
-  "Tobin: \"Jaguars TT 31.5\" (his lock) has no over/under in the note. Loaded as over; confirm."
- ]
+ "needs_review": []
 }
