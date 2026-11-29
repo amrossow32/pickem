@@ -134,7 +134,10 @@
    "away": "Purdue",
    "home": "Indiana",
    "kickoff": "2026-11-29T00:00:00Z",
-   "final": null,
+   "final": {
+    "away": 14,
+    "home": 41
+   },
    "odds_event_id": "7f3768e75aa0ea31e6a30cff6cf631be"
   },
   {
@@ -143,7 +146,10 @@
    "away": "Boise State",
    "home": "Colorado State",
    "kickoff": "2026-11-28T23:00:00Z",
-   "final": null,
+   "final": {
+    "away": 49,
+    "home": 28
+   },
    "odds_event_id": "fc256824e407a09580ec73661749dc2e"
   },
   {
