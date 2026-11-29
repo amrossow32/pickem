@@ -182,7 +182,10 @@
    "away": "Baylor",
    "home": "Houston",
    "kickoff": "2026-11-29T02:30:00Z",
-   "final": null,
+   "final": {
+    "away": 27,
+    "home": 30
+   },
    "odds_event_id": "3ed1c65f3b2b8392d0ca7c806c559898"
   },
   {
@@ -191,7 +194,10 @@
    "away": "Falcons",
    "home": "Vikings",
    "kickoff": "2026-11-29T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 14,
+    "home": 28
+   },
    "odds_event_id": "6a05021bdb6bab24b9bb381ffff10f0c"
   },
   {
@@ -200,7 +206,10 @@
    "away": "Ravens",
    "home": "Texans",
    "kickoff": "2026-11-29T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 23,
+    "home": 26
+   },
    "odds_event_id": "60d0c074801985c1062795362a24200e"
   },
   {
@@ -209,7 +218,10 @@
    "away": "Saints",
    "home": "Bengals",
    "kickoff": "2026-11-29T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 9,
+    "home": 19
+   },
    "odds_event_id": "f7d3ae7a8fe2438cef7d7d7bc67e31db"
   },
   {
@@ -218,7 +230,10 @@
    "away": "Giants",
    "home": "Colts",
    "kickoff": "2026-11-29T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 34,
+    "home": 30
+   },
    "odds_event_id": "e9da808e36e1b7475698a57465ad4519"
   },
   {
@@ -227,7 +242,10 @@
    "away": "Titans",
    "home": "Jaguars",
    "kickoff": "2026-11-29T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 20,
+    "home": 37
+   },
    "odds_event_id": "81a8fee5b649a3ad5ad59e9528f2f376"
   },
   {
