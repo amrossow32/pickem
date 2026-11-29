@@ -23,7 +23,7 @@ Steps:
    shows as a line move. Do not round or "fix" anything.
    Picks have a "market": "spread" picks take the team's spread from the spreads market;
    "total" picks (side "over" or "under") take the game total from the totals market.
-   "spread_h1" (first-half) picks cannot be priced from this feed: put them in needs_review.
+   "spread_h1" and "total_h1" (first-half) picks cannot be priced from this feed: put them in needs_review.
    Only use odds for games whose commence_time is still in the future; never take a live line.
 5. If a picked game cannot be found at the official book, try the other books in the
    response, use that line, and record which book in a "line_note" field on the pick.

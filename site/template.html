@@ -124,15 +124,17 @@ const S = L.scoring;
 const byId = Object.fromEntries(L.players.map(p=>[p.id,p]));
 const fmt = n => n==null ? '' : (n>0?'+':'')+String(n).replace(/\.5$/,'½').replace(/^(\+|-)?0½$/,'$1½');
 const fmtLine = n => n==null ? '—' : (n===0?'PK':(n>0?'+':'')+n);
-const isTotal = p => p.market==='total' || p.market==='team_total';
+const isTotal = p => p.market==='total' || p.market==='team_total' || p.market==='total_h1';
 const pickLine = (p,n) => isTotal(p) ? (n==null?'—':(p.side==='over'?'o':'u')+n) : fmtLine(n);
-const pickName = p => p.market==='team_total' ? `${p.team} ${p.side==='over'?'over':'under'}` : isTotal(p) ? (p.side==='over'?'Over':'Under') : (p.team+(p.market==='spread_h1'?' 1H':''));
+const pickName = p => p.market==='team_total' ? `${p.team} ${p.side==='over'?'over':'under'}` : p.market==='total_h1' ? (p.side==='over'?'1H Over':'1H Under') : isTotal(p) ? (p.side==='over'?'Over':'Under') : (p.team+(p.market==='spread_h1'?' 1H':''));
 const tz = L.timezone || 'America/Los_Angeles';
 const dt = iso => iso ? new Date(iso).toLocaleString('en-US',{timeZone:tz,month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}) + ' PT' : '—';
 
 /* grading */
 function gradePick(p, g){
   if(p.manual_result) return p.manual_result;
+  if(p.market==='total_h1'){ const h=g&&g.final_h1; const l=p.official_line??p.submitted_line; if(!h||l==null) return 'pending';
+    const sum=h.away+h.home; const m = p.side==='over'? sum-l : l-sum; return m>0?'W':m<0?'L':'P'; }
   if(p.market==='spread_h1'){ const h=g&&g.final_h1; const l=p.official_line??p.submitted_line; if(!h||l==null) return 'pending';
     const m=(p.side==='away'?h.away-h.home:h.home-h.away)+l; return m>0?'W':m<0?'L':'P'; }
   if(g && g.voided) return 'P';

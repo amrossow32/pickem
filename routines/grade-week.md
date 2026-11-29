@@ -15,7 +15,7 @@ Steps (steps 2 and 3 are automated: `python3 tools/update_scores.py N` with ODDS
    grade as a push for everyone who picked them.
 3. Write final: {away, home} for completed games. Spreads and totals both grade from this.
    Picks with a manual_result are left alone. For a game with a first-half pick (market
-   "spread_h1"), also write final_h1: {away, home}, the sum of the first two quarters from
+   "spread_h1" or "total_h1"), also write final_h1: {away, home}, the sum of the first two quarters from
    ESPN's public scoreboard (site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard
    ?dates=YYYYMMDD, or .../college-football/scoreboard), competitors[].linescores. Save that
    response to data/raw too. If ESPN has no linescores for it, put it in needs_review. Do not compute results yourself; the

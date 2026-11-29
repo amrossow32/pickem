@@ -19,7 +19,7 @@ for g in w["games"]:
         d = {x["name"]: int(x["score"]) for x in e["scores"]}
         g["final"] = {"away": d[e["away_team"]], "home": d[e["home_team"]]}; changed = True; new.append(g["id"])
         print("FINAL", g["away"], g["final"]["away"], g["home"], g["final"]["home"])
-h1 = {k["game_id"] for k in w["picks"] if k.get("market") == "spread_h1" and not k.get("manual_result")}
+h1 = {k["game_id"] for k in w["picks"] if k.get("market") in ("spread_h1", "total_h1") and not k.get("manual_result")}
 espn = {}
 for g in w["games"]:
     if g["id"] in h1 and g["final"] and not g.get("final_h1"):
