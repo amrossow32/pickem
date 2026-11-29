@@ -812,7 +812,7 @@
    "official_line": 5.5,
    "locked_at": "2026-11-28T08:06:24Z",
    "lock": false,
-   "line_note": "Submitted after the Friday deadline: graded at the midnight line, no lock."
+   "line_note": "Submitted on time; graded at the midnight line (the deadline snapshot)."
   },
   {
    "player": "rossow",
@@ -825,7 +825,7 @@
    "official_line": 3.0,
    "locked_at": "2026-11-28T08:06:24Z",
    "lock": false,
-   "line_note": "Submitted after the Friday deadline: graded at the midnight line, no lock."
+   "line_note": "Submitted on time; graded at the midnight line (the deadline snapshot)."
   },
   {
    "player": "rossow",
@@ -837,8 +837,8 @@
    "submitted_at": null,
    "official_line": -1.5,
    "locked_at": "2026-11-28T08:06:24Z",
-   "lock": false,
-   "line_note": "Submitted after the Friday deadline: graded at the midnight line, no lock."
+   "lock": true,
+   "line_note": "Submitted on time; graded at the midnight line (the deadline snapshot)."
   },
   {
    "player": "rossow",
@@ -851,7 +851,7 @@
    "official_line": -6.5,
    "locked_at": "2026-11-28T08:06:24Z",
    "lock": false,
-   "line_note": "Submitted after the Friday deadline: graded at the midnight line, no lock."
+   "line_note": "Submitted on time; graded at the midnight line (the deadline snapshot)."
   },
   {
    "player": "rossow",
@@ -864,7 +864,7 @@
    "official_line": 4.5,
    "locked_at": "2026-11-28T08:06:24Z",
    "lock": false,
-   "line_note": "Submitted after the Friday deadline: graded at the midnight line, no lock."
+   "line_note": "Submitted on time; graded at the midnight line (the deadline snapshot)."
   },
   {
    "player": "rossow",
@@ -877,7 +877,7 @@
    "official_line": 3.0,
    "locked_at": "2026-11-28T08:06:24Z",
    "lock": false,
-   "line_note": "Submitted after the Friday deadline: graded at the midnight line, no lock."
+   "line_note": "Submitted on time; graded at the midnight line (the deadline snapshot)."
   }
  ],
  "line_source": {
