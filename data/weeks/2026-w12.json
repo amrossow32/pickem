@@ -299,7 +299,10 @@
    "away": "Raiders",
    "home": "Browns",
    "kickoff": "2026-11-30T01:20:00Z",
-   "final": null,
+   "final": {
+    "away": 16,
+    "home": 13
+   },
    "odds_event_id": "eaa993c3d62d6b5aeb6142cdd7862fd5"
   }
  ],
