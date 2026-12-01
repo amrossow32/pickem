@@ -1,7 +1,7 @@
 {
  "week": 12,
  "label": "Week 12",
- "status": "locked",
+ "status": "graded",
  "sample": false,
  "games": [
   {
@@ -290,7 +290,10 @@
    "away": "Panthers",
    "home": "Buccaneers",
    "kickoff": "2026-12-01T01:15:00Z",
-   "final": null,
+   "final": {
+    "away": 38,
+    "home": 20
+   },
    "odds_event_id": "2cdaecba7c0bff9b58a48a82e6ee17a7"
   },
   {
