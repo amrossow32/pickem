@@ -1,0 +1,1634 @@
+{
+ "fetched_at": "2026-12-05T08:06:10Z",
+ "book": "draftkings",
+ "americanfootball_nfl": [
+  {
+   "id": "c94419ba8fb818fc36a5b21b526aab75",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "home_team": "Atlanta Falcons",
+   "away_team": "Detroit Lions",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Atlanta Falcons",
+         "price": 1.93,
+         "point": 6.5
+        },
+        {
+         "name": "Detroit Lions",
+         "price": 1.89,
+         "point": -6.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.88,
+         "point": 53.5
+        },
+        {
+         "name": "Under",
+         "price": 1.94,
+         "point": 53.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0236f9aa68d65ea03bd1ca025b749c20",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "home_team": "Chicago Bears",
+   "away_team": "Jacksonville Jaguars",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Chicago Bears",
+         "price": 1.88,
+         "point": -3.0
+        },
+        {
+         "name": "Jacksonville Jaguars",
+         "price": 1.93,
+         "point": 3.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.92,
+         "point": 43.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 43.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b447fab53534af892f98a74eae26c1c6",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "home_team": "Cleveland Browns",
+   "away_team": "Cincinnati Bengals",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Cincinnati Bengals",
+         "price": 1.9,
+         "point": -7.0
+        },
+        {
+         "name": "Cleveland Browns",
+         "price": 1.93,
+         "point": 7.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 40.5
+        },
+        {
+         "name": "Under",
+         "price": 1.92,
+         "point": 40.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1ccb61b811b7aae4270df22a67e6459f",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "home_team": "New Orleans Saints",
+   "away_team": "Green Bay Packers",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Green Bay Packers",
+         "price": 1.82,
+         "point": -5.5
+        },
+        {
+         "name": "New Orleans Saints",
+         "price": 2.02,
+         "point": 5.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.92,
+         "point": 43.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 43.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f8a92363386bd337975650879086cca6",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "home_team": "Tampa Bay Buccaneers",
+   "away_team": "Los Angeles Chargers",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Los Angeles Chargers",
+         "price": 1.92,
+         "point": 6.0
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "price": 1.91,
+         "point": -6.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 41.5
+        },
+        {
+         "name": "Under",
+         "price": 1.92,
+         "point": 41.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a5495c3360b3bb13da76ba23a675c9ef",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "home_team": "New York Giants",
+   "away_team": "San Francisco 49ers",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "New York Giants",
+         "price": 1.93,
+         "point": 6.5
+        },
+        {
+         "name": "San Francisco 49ers",
+         "price": 1.9,
+         "point": -6.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.95,
+         "point": 46.5
+        },
+        {
+         "name": "Under",
+         "price": 1.88,
+         "point": 46.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ae3429e95ee704c7fd001cade20072d0",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T18:00:00Z",
+   "home_team": "Tennessee Titans",
+   "away_team": "Washington Commanders",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Tennessee Titans",
+         "price": 1.93,
+         "point": 3.5
+        },
+        {
+         "name": "Washington Commanders",
+         "price": 1.89,
+         "point": -3.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.97,
+         "point": 43.5
+        },
+        {
+         "name": "Under",
+         "price": 1.85,
+         "point": 43.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f4897f48a5351881280f7598bd826408",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T21:05:00Z",
+   "home_team": "Arizona Cardinals",
+   "away_team": "Philadelphia Eagles",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Arizona Cardinals",
+         "price": 1.93,
+         "point": 3.5
+        },
+        {
+         "name": "Philadelphia Eagles",
+         "price": 1.89,
+         "point": -3.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.86,
+         "point": 37.5
+        },
+        {
+         "name": "Under",
+         "price": 1.97,
+         "point": 37.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9a55467e1cd6310ae2af20d8154612e1",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T21:05:00Z",
+   "home_team": "Denver Broncos",
+   "away_team": "Miami Dolphins",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Denver Broncos",
+         "price": 1.82,
+         "point": -16.5
+        },
+        {
+         "name": "Miami Dolphins",
+         "price": 2.02,
+         "point": 16.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.94,
+         "point": 36.5
+        },
+        {
+         "name": "Under",
+         "price": 1.88,
+         "point": 36.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4116dbff75ab7957b69c2152f204b74d",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T21:25:00Z",
+   "home_team": "New England Patriots",
+   "away_team": "Buffalo Bills",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": 1.88,
+         "point": -8.5
+        },
+        {
+         "name": "New England Patriots",
+         "price": 1.94,
+         "point": 8.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.98,
+         "point": 44.5
+        },
+        {
+         "name": "Under",
+         "price": 1.85,
+         "point": 44.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c186c605febd6370b292469c9151cfb3",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-06T21:25:00Z",
+   "home_team": "Minnesota Vikings",
+   "away_team": "Carolina Panthers",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Carolina Panthers",
+         "price": 1.89,
+         "point": 7.0
+        },
+        {
+         "name": "Minnesota Vikings",
+         "price": 1.93,
+         "point": -7.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.93,
+         "point": 44.5
+        },
+        {
+         "name": "Under",
+         "price": 1.89,
+         "point": 44.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "26bf8e165d2d273ed0772a355f07ab16",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-07T01:20:00Z",
+   "home_team": "Pittsburgh Steelers",
+   "away_team": "Houston Texans",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Houston Texans",
+         "price": 1.88,
+         "point": -1.5
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "price": 1.95,
+         "point": 1.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.99,
+         "point": 37.5
+        },
+        {
+         "name": "Under",
+         "price": 1.84,
+         "point": 37.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0db4646c964ecdff19957373fe707546",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-08T01:15:00Z",
+   "home_team": "Seattle Seahawks",
+   "away_team": "Dallas Cowboys",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Dallas Cowboys",
+         "price": 1.95,
+         "point": 6.5
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": 1.87,
+         "point": -6.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.85,
+         "point": 51.5
+        },
+        {
+         "name": "Under",
+         "price": 1.97,
+         "point": 51.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-11T01:15:00Z",
+   "home_team": "New England Patriots",
+   "away_team": "Minnesota Vikings",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Minnesota Vikings",
+         "price": 1.91,
+         "point": -6.0
+        },
+        {
+         "name": "New England Patriots",
+         "price": 1.92,
+         "point": 6.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.85,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "price": 1.97,
+         "point": 38.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f7fba6b1804e02292ee0ce4738484258",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T18:00:00Z",
+   "home_team": "Cleveland Browns",
+   "away_team": "Atlanta Falcons",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Atlanta Falcons",
+         "price": 1.87,
+         "point": 1.5
+        },
+        {
+         "name": "Cleveland Browns",
+         "price": 1.96,
+         "point": -1.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 40.5
+        },
+        {
+         "name": "Under",
+         "price": 1.92,
+         "point": 40.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bec99e2f2b4c80e345731d69ee38d831",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T18:00:00Z",
+   "home_team": "Baltimore Ravens",
+   "away_team": "Tampa Bay Buccaneers",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Baltimore Ravens",
+         "price": 1.88,
+         "point": -1.5
+        },
+        {
+         "name": "Tampa Bay Buccaneers",
+         "price": 1.95,
+         "point": 1.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.87,
+         "point": 43.5
+        },
+        {
+         "name": "Under",
+         "price": 1.96,
+         "point": 43.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dcc7b377d3b3ec990304612bbef47d3d",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T18:00:00Z",
+   "home_team": "Carolina Panthers",
+   "away_team": "New Orleans Saints",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Carolina Panthers",
+         "price": 1.87,
+         "point": -6.5
+        },
+        {
+         "name": "New Orleans Saints",
+         "price": 1.96,
+         "point": 6.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.96,
+         "point": 44.5
+        },
+        {
+         "name": "Under",
+         "price": 1.87,
+         "point": 44.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2c6added7199a59f1e9dae8492c29da4",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T18:00:00Z",
+   "home_team": "Miami Dolphins",
+   "away_team": "Chicago Bears",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Chicago Bears",
+         "price": 1.91,
+         "point": -15.5
+        },
+        {
+         "name": "Miami Dolphins",
+         "price": 1.92,
+         "point": 15.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 44.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 44.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T18:00:00Z",
+   "home_team": "Cincinnati Bengals",
+   "away_team": "Kansas City Chiefs",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Cincinnati Bengals",
+         "price": 1.81,
+         "point": 1.5
+        },
+        {
+         "name": "Kansas City Chiefs",
+         "price": 2.03,
+         "point": -1.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.94,
+         "point": 48.5
+        },
+        {
+         "name": "Under",
+         "price": 1.88,
+         "point": 48.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5185ace33aebc87d39074147940f2fa5",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T18:00:00Z",
+   "home_team": "New York Jets",
+   "away_team": "Denver Broncos",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Denver Broncos",
+         "price": 1.96,
+         "point": -3.5
+        },
+        {
+         "name": "New York Jets",
+         "price": 1.87,
+         "point": 3.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 42.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 42.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a31f461ccd92e1072f23ccfae281ae9a",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T18:00:00Z",
+   "home_team": "Detroit Lions",
+   "away_team": "Tennessee Titans",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Detroit Lions",
+         "price": 1.92,
+         "point": -12.5
+        },
+        {
+         "name": "Tennessee Titans",
+         "price": 1.91,
+         "point": 12.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.92,
+         "point": 55.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 55.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5dc9cb8fba610d682dc670ae4e7d59f3",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T18:00:00Z",
+   "home_team": "Washington Commanders",
+   "away_team": "Houston Texans",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Houston Texans",
+         "price": 1.91,
+         "point": -2.5
+        },
+        {
+         "name": "Washington Commanders",
+         "price": 1.92,
+         "point": 2.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 46.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 46.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "45203f985f8d1567ad19b0617dd267f8",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T18:00:00Z",
+   "home_team": "Philadelphia Eagles",
+   "away_team": "Indianapolis Colts",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Indianapolis Colts",
+         "price": 1.92,
+         "point": 3.5
+        },
+        {
+         "name": "Philadelphia Eagles",
+         "price": 1.91,
+         "point": -3.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 42.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 42.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "484c491dc1dee090d740ba077b7d9709",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T21:05:00Z",
+   "home_team": "Las Vegas Raiders",
+   "away_team": "Los Angeles Chargers",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Las Vegas Raiders",
+         "price": 1.87,
+         "point": -3.0
+        },
+        {
+         "name": "Los Angeles Chargers",
+         "price": 1.96,
+         "point": 3.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.84,
+         "point": 42.5
+        },
+        {
+         "name": "Under",
+         "price": 1.99,
+         "point": 42.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-13T21:25:00Z",
+   "home_team": "Seattle Seahawks",
+   "away_team": "New York Giants",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "New York Giants",
+         "price": 1.93,
+         "point": 7.0
+        },
+        {
+         "name": "Seattle Seahawks",
+         "price": 1.9,
+         "point": -7.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.96,
+         "point": 42.5
+        },
+        {
+         "name": "Under",
+         "price": 1.87,
+         "point": 42.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4877c048defcb80e0ab37c0688f37f6",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-14T01:20:00Z",
+   "home_team": "Green Bay Packers",
+   "away_team": "Buffalo Bills",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bills",
+         "price": 1.96,
+         "point": -3.0
+        },
+        {
+         "name": "Green Bay Packers",
+         "price": 1.87,
+         "point": 3.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 46.5
+        },
+        {
+         "name": "Under",
+         "price": 1.92,
+         "point": 46.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+   "sport_key": "americanfootball_nfl",
+   "sport_title": "NFL",
+   "commence_time": "2026-12-15T01:15:00Z",
+   "home_team": "Jacksonville Jaguars",
+   "away_team": "Pittsburgh Steelers",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:04:02Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Jacksonville Jaguars",
+         "price": 1.89,
+         "point": -7.0
+        },
+        {
+         "name": "Pittsburgh Steelers",
+         "price": 1.93,
+         "point": 7.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:04:02Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 42.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 42.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "americanfootball_ncaaf": [
+  {
+   "id": "b068208fbe9e48086225135cd7490938",
+   "sport_key": "americanfootball_ncaaf",
+   "sport_title": "NCAAF",
+   "commence_time": "2026-12-05T17:00:00Z",
+   "home_team": "Buffalo Bulls",
+   "away_team": "Toledo Rockets",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:05:38Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Buffalo Bulls",
+         "price": 1.91,
+         "point": 7.5
+        },
+        {
+         "name": "Toledo Rockets",
+         "price": 1.91,
+         "point": -7.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.95,
+         "point": 49.5
+        },
+        {
+         "name": "Under",
+         "price": 1.87,
+         "point": 49.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7343d0c535f8836e761813fdfa88c9f1",
+   "sport_key": "americanfootball_ncaaf",
+   "sport_title": "NCAAF",
+   "commence_time": "2026-12-05T17:00:00Z",
+   "home_team": "Miami Hurricanes",
+   "away_team": "Wake Forest Demon Deacons",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:05:38Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Miami Hurricanes",
+         "price": 1.93,
+         "point": -3.0
+        },
+        {
+         "name": "Wake Forest Demon Deacons",
+         "price": 1.89,
+         "point": 3.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.95,
+         "point": 58.5
+        },
+        {
+         "name": "Under",
+         "price": 1.87,
+         "point": 58.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10779f897a0eba5e7c3d5805ba179cdf",
+   "sport_key": "americanfootball_ncaaf",
+   "sport_title": "NCAAF",
+   "commence_time": "2026-12-05T21:00:00Z",
+   "home_team": "Georgia Bulldogs",
+   "away_team": "Texas Longhorns",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:05:38Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Georgia Bulldogs",
+         "price": 1.95,
+         "point": -8.5
+        },
+        {
+         "name": "Texas Longhorns",
+         "price": 1.87,
+         "point": 8.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 43.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 43.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "95fd102b4a525d900e4ef4991a705bba",
+   "sport_key": "americanfootball_ncaaf",
+   "sport_title": "NCAAF",
+   "commence_time": "2026-12-06T01:00:00Z",
+   "home_team": "Indiana Hoosiers",
+   "away_team": "UCLA Bruins",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:05:38Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Indiana Hoosiers",
+         "price": 1.91,
+         "point": -14.0
+        },
+        {
+         "name": "UCLA Bruins",
+         "price": 1.91,
+         "point": 14.0
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.95,
+         "point": 38.5
+        },
+        {
+         "name": "Under",
+         "price": 1.87,
+         "point": 38.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
+   "sport_key": "americanfootball_ncaaf",
+   "sport_title": "NCAAF",
+   "commence_time": "2026-12-06T01:00:00Z",
+   "home_team": "UTSA Roadrunners",
+   "away_team": "North Texas Mean Green",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:05:38Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "North Texas Mean Green",
+         "price": 1.91,
+         "point": 4.5
+        },
+        {
+         "name": "UTSA Roadrunners",
+         "price": 1.91,
+         "point": -4.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 57.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 57.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+   "sport_key": "americanfootball_ncaaf",
+   "sport_title": "NCAAF",
+   "commence_time": "2026-12-12T20:00:00Z",
+   "home_team": "Army Black Knights",
+   "away_team": "Navy Midshipmen",
+   "bookmakers": [
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "last_update": "2026-12-05T08:05:38Z",
+     "markets": [
+      {
+       "key": "spreads",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Army Black Knights",
+         "price": 1.95,
+         "point": -1.5
+        },
+        {
+         "name": "Navy Midshipmen",
+         "price": 1.87,
+         "point": 1.5
+        }
+       ]
+      },
+      {
+       "key": "totals",
+       "last_update": "2026-12-05T08:05:38Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "price": 1.91,
+         "point": 40.5
+        },
+        {
+         "name": "Under",
+         "price": 1.91,
+         "point": 40.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f009fa70a49dbbb086cac6fd37683994",
+   "sport_key": "americanfootball_ncaaf",
+   "sport_title": "NCAAF",
+   "commence_time": "2026-12-22T18:30:00Z",
+   "home_team": "Miami (OH) RedHawks",
+   "away_team": "Delaware Blue Hens",
+   "bookmakers": []
+  }
+ ]
+}
