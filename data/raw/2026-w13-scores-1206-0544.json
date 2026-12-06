@@ -1,0 +1,550 @@
+{
+ "fetched_at": "2026-12-06T05:44:31Z",
+ "daysFrom": 3,
+ "responses": {
+  "americanfootball_nfl": [
+   {
+    "id": "06e52a676b516186989e3b181a37c8a7",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-04T01:16:51Z",
+    "completed": true,
+    "home_team": "Los Angeles Rams",
+    "away_team": "Kansas City Chiefs",
+    "scores": [
+     {
+      "name": "Los Angeles Rams",
+      "score": "10"
+     },
+     {
+      "name": "Kansas City Chiefs",
+      "score": "17"
+     }
+    ],
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "c94419ba8fb818fc36a5b21b526aab75",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "completed": false,
+    "home_team": "Atlanta Falcons",
+    "away_team": "Detroit Lions",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "0236f9aa68d65ea03bd1ca025b749c20",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "completed": false,
+    "home_team": "Chicago Bears",
+    "away_team": "Jacksonville Jaguars",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "b447fab53534af892f98a74eae26c1c6",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "completed": false,
+    "home_team": "Cleveland Browns",
+    "away_team": "Cincinnati Bengals",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "1ccb61b811b7aae4270df22a67e6459f",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "completed": false,
+    "home_team": "New Orleans Saints",
+    "away_team": "Green Bay Packers",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "f8a92363386bd337975650879086cca6",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "completed": false,
+    "home_team": "Tampa Bay Buccaneers",
+    "away_team": "Los Angeles Chargers",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "a5495c3360b3bb13da76ba23a675c9ef",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "completed": false,
+    "home_team": "New York Giants",
+    "away_team": "San Francisco 49ers",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "ae3429e95ee704c7fd001cade20072d0",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T18:00:00Z",
+    "completed": false,
+    "home_team": "Tennessee Titans",
+    "away_team": "Washington Commanders",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "f4897f48a5351881280f7598bd826408",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T21:05:00Z",
+    "completed": false,
+    "home_team": "Arizona Cardinals",
+    "away_team": "Philadelphia Eagles",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "9a55467e1cd6310ae2af20d8154612e1",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T21:05:00Z",
+    "completed": false,
+    "home_team": "Denver Broncos",
+    "away_team": "Miami Dolphins",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "4116dbff75ab7957b69c2152f204b74d",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T21:25:00Z",
+    "completed": false,
+    "home_team": "New England Patriots",
+    "away_team": "Buffalo Bills",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "c186c605febd6370b292469c9151cfb3",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-06T21:25:00Z",
+    "completed": false,
+    "home_team": "Minnesota Vikings",
+    "away_team": "Carolina Panthers",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "26bf8e165d2d273ed0772a355f07ab16",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-07T01:20:00Z",
+    "completed": false,
+    "home_team": "Pittsburgh Steelers",
+    "away_team": "Houston Texans",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "0db4646c964ecdff19957373fe707546",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-08T01:15:00Z",
+    "completed": false,
+    "home_team": "Seattle Seahawks",
+    "away_team": "Dallas Cowboys",
+    "scores": null,
+    "last_update": "2026-12-04T09:32:16Z"
+   },
+   {
+    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-11T01:15:00Z",
+    "completed": false,
+    "home_team": "New England Patriots",
+    "away_team": "Minnesota Vikings",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "f7fba6b1804e02292ee0ce4738484258",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "completed": false,
+    "home_team": "Cleveland Browns",
+    "away_team": "Atlanta Falcons",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "bec99e2f2b4c80e345731d69ee38d831",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "completed": false,
+    "home_team": "Baltimore Ravens",
+    "away_team": "Tampa Bay Buccaneers",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "dcc7b377d3b3ec990304612bbef47d3d",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "completed": false,
+    "home_team": "Carolina Panthers",
+    "away_team": "New Orleans Saints",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "2c6added7199a59f1e9dae8492c29da4",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "completed": false,
+    "home_team": "Miami Dolphins",
+    "away_team": "Chicago Bears",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "completed": false,
+    "home_team": "Cincinnati Bengals",
+    "away_team": "Kansas City Chiefs",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "5185ace33aebc87d39074147940f2fa5",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "completed": false,
+    "home_team": "New York Jets",
+    "away_team": "Denver Broncos",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "a31f461ccd92e1072f23ccfae281ae9a",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "completed": false,
+    "home_team": "Detroit Lions",
+    "away_team": "Tennessee Titans",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "5dc9cb8fba610d682dc670ae4e7d59f3",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "completed": false,
+    "home_team": "Washington Commanders",
+    "away_team": "Houston Texans",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "45203f985f8d1567ad19b0617dd267f8",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "completed": false,
+    "home_team": "Philadelphia Eagles",
+    "away_team": "Indianapolis Colts",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "484c491dc1dee090d740ba077b7d9709",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T21:05:00Z",
+    "completed": false,
+    "home_team": "Las Vegas Raiders",
+    "away_team": "Los Angeles Chargers",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T21:25:00Z",
+    "completed": false,
+    "home_team": "Seattle Seahawks",
+    "away_team": "New York Giants",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "c4877c048defcb80e0ab37c0688f37f6",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-14T01:20:00Z",
+    "completed": false,
+    "home_team": "Green Bay Packers",
+    "away_team": "Buffalo Bills",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-15T01:15:00Z",
+    "completed": false,
+    "home_team": "Jacksonville Jaguars",
+    "away_team": "Pittsburgh Steelers",
+    "scores": null,
+    "last_update": null
+   }
+  ],
+  "americanfootball_ncaaf": [
+   {
+    "id": "b1917ee07022b77bfd3b3d8be9123f28",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-04T23:07:00Z",
+    "completed": true,
+    "home_team": "Liberty Flames",
+    "away_team": "Jacksonville State Gamecocks",
+    "scores": [
+     {
+      "name": "Liberty Flames",
+      "score": "17"
+     },
+     {
+      "name": "Jacksonville State Gamecocks",
+      "score": "20"
+     }
+    ],
+    "last_update": "2026-12-05T10:59:45Z"
+   },
+   {
+    "id": "948338a4774b4264af4f2c4b4d603099",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-05T00:00:00Z",
+    "completed": true,
+    "home_team": "Georgia Southern Eagles",
+    "away_team": "Louisiana Tech Bulldogs",
+    "scores": [
+     {
+      "name": "Georgia Southern Eagles",
+      "score": "41"
+     },
+     {
+      "name": "Louisiana Tech Bulldogs",
+      "score": "17"
+     }
+    ],
+    "last_update": "2026-12-05T11:44:12Z"
+   },
+   {
+    "id": "a91ec7ebf1a48ebc073c185bcc4feff5",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-05T01:09:55Z",
+    "completed": true,
+    "home_team": "Boise State Broncos",
+    "away_team": "San Diego State Aztecs",
+    "scores": [
+     {
+      "name": "Boise State Broncos",
+      "score": "28"
+     },
+     {
+      "name": "San Diego State Aztecs",
+      "score": "17"
+     }
+    ],
+    "last_update": "2026-12-05T11:44:12Z"
+   },
+   {
+    "id": "f88bd531ffad85e814601239984360c9",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-05T01:16:00Z",
+    "completed": true,
+    "home_team": "Utah Utes",
+    "away_team": "Texas Tech Red Raiders",
+    "scores": [
+     {
+      "name": "Utah Utes",
+      "score": "34"
+     },
+     {
+      "name": "Texas Tech Red Raiders",
+      "score": "33"
+     }
+    ],
+    "last_update": "2026-12-05T11:44:12Z"
+   },
+   {
+    "id": "30ee5ae0bc59c273c7af14e8d87d3e05",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-05T02:15:00Z",
+    "completed": true,
+    "home_team": "New Mexico Lobos",
+    "away_team": "North Dakota State Bison",
+    "scores": [
+     {
+      "name": "New Mexico Lobos",
+      "score": "30"
+     },
+     {
+      "name": "North Dakota State Bison",
+      "score": "27"
+     }
+    ],
+    "last_update": "2026-12-05T11:44:12Z"
+   },
+   {
+    "id": "7343d0c535f8836e761813fdfa88c9f1",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-05T17:08:10Z",
+    "completed": true,
+    "home_team": "Miami Hurricanes",
+    "away_team": "Wake Forest Demon Deacons",
+    "scores": [
+     {
+      "name": "Miami Hurricanes",
+      "score": "31"
+     },
+     {
+      "name": "Wake Forest Demon Deacons",
+      "score": "34"
+     }
+    ],
+    "last_update": "2026-12-06T04:59:56Z"
+   },
+   {
+    "id": "b068208fbe9e48086225135cd7490938",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-05T17:12:00Z",
+    "completed": true,
+    "home_team": "Buffalo Bulls",
+    "away_team": "Toledo Rockets",
+    "scores": [
+     {
+      "name": "Buffalo Bulls",
+      "score": "16"
+     },
+     {
+      "name": "Toledo Rockets",
+      "score": "17"
+     }
+    ],
+    "last_update": "2026-12-06T04:59:59Z"
+   },
+   {
+    "id": "10779f897a0eba5e7c3d5805ba179cdf",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-05T21:15:54Z",
+    "completed": true,
+    "home_team": "Georgia Bulldogs",
+    "away_team": "Texas Longhorns",
+    "scores": [
+     {
+      "name": "Georgia Bulldogs",
+      "score": "34"
+     },
+     {
+      "name": "Texas Longhorns",
+      "score": "17"
+     }
+    ],
+    "last_update": "2026-12-06T05:44:14Z"
+   },
+   {
+    "id": "95fd102b4a525d900e4ef4991a705bba",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-06T01:11:49Z",
+    "completed": true,
+    "home_team": "Indiana Hoosiers",
+    "away_team": "UCLA Bruins",
+    "scores": [
+     {
+      "name": "Indiana Hoosiers",
+      "score": "31"
+     },
+     {
+      "name": "UCLA Bruins",
+      "score": "21"
+     }
+    ],
+    "last_update": "2026-12-06T05:44:14Z"
+   },
+   {
+    "id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-06T01:16:00Z",
+    "completed": true,
+    "home_team": "UTSA Roadrunners",
+    "away_team": "North Texas Mean Green",
+    "scores": [
+     {
+      "name": "UTSA Roadrunners",
+      "score": "39"
+     },
+     {
+      "name": "North Texas Mean Green",
+      "score": "38"
+     }
+    ],
+    "last_update": "2026-12-06T05:44:14Z"
+   },
+   {
+    "id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-12T20:00:00Z",
+    "completed": false,
+    "home_team": "Army Black Knights",
+    "away_team": "Navy Midshipmen",
+    "scores": null,
+    "last_update": null
+   },
+   {
+    "id": "f009fa70a49dbbb086cac6fd37683994",
+    "sport_key": "americanfootball_ncaaf",
+    "sport_title": "NCAAF",
+    "commence_time": "2026-12-22T18:30:00Z",
+    "completed": false,
+    "home_team": "Miami (OH) RedHawks",
+    "away_team": "Delaware Blue Hens",
+    "scores": null,
+    "last_update": null
+   }
+  ]
+ },
+ "espn_first_half": {}
+}
