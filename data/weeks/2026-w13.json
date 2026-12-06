@@ -118,7 +118,10 @@
    "away": "Lions",
    "home": "Falcons",
    "kickoff": "2026-12-06T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 20,
+    "home": 12
+   },
    "odds_event_id": "c94419ba8fb818fc36a5b21b526aab75"
   },
   {
@@ -127,7 +130,10 @@
    "away": "Jaguars",
    "home": "Bears",
    "kickoff": "2026-12-06T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 9,
+    "home": 27
+   },
    "odds_event_id": "0236f9aa68d65ea03bd1ca025b749c20"
   },
   {
@@ -136,7 +142,10 @@
    "away": "Bengals",
    "home": "Browns",
    "kickoff": "2026-12-06T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 10,
+    "home": 27
+   },
    "odds_event_id": "b447fab53534af892f98a74eae26c1c6"
   },
   {
@@ -145,7 +154,10 @@
    "away": "Packers",
    "home": "Saints",
    "kickoff": "2026-12-06T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 33,
+    "home": 20
+   },
    "odds_event_id": "1ccb61b811b7aae4270df22a67e6459f"
   },
   {
@@ -154,7 +166,10 @@
    "away": "Chargers",
    "home": "Buccaneers",
    "kickoff": "2026-12-06T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 12,
+    "home": 20
+   },
    "odds_event_id": "f8a92363386bd337975650879086cca6"
   },
   {
@@ -163,7 +178,10 @@
    "away": "49ers",
    "home": "Giants",
    "kickoff": "2026-12-06T18:00:00Z",
-   "final": null,
+   "final": {
+    "away": 33,
+    "home": 23
+   },
    "odds_event_id": "a5495c3360b3bb13da76ba23a675c9ef"
   },
   {
@@ -172,8 +190,15 @@
    "away": "Commanders",
    "home": "Titans",
    "kickoff": "2026-12-06T18:00:00Z",
-   "final": null,
-   "odds_event_id": "ae3429e95ee704c7fd001cade20072d0"
+   "final": {
+    "away": 20,
+    "home": 27
+   },
+   "odds_event_id": "ae3429e95ee704c7fd001cade20072d0",
+   "final_h1": {
+    "away": 3,
+    "home": 13
+   }
   },
   {
    "id": "w13g17",
