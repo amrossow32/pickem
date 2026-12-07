@@ -206,7 +206,10 @@
    "away": "Eagles",
    "home": "Cardinals",
    "kickoff": "2026-12-06T21:05:00Z",
-   "final": null,
+   "final": {
+    "away": 38,
+    "home": 39
+   },
    "odds_event_id": "f4897f48a5351881280f7598bd826408"
   },
   {
@@ -215,7 +218,10 @@
    "away": "Panthers",
    "home": "Vikings",
    "kickoff": "2026-12-06T21:25:00Z",
-   "final": null,
+   "final": {
+    "away": 17,
+    "home": 30
+   },
    "odds_event_id": "c186c605febd6370b292469c9151cfb3"
   },
   {
