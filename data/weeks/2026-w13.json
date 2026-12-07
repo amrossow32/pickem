@@ -230,7 +230,10 @@
    "away": "Texans",
    "home": "Steelers",
    "kickoff": "2026-12-07T01:20:00Z",
-   "final": null,
+   "final": {
+    "away": 10,
+    "home": 13
+   },
    "odds_event_id": "26bf8e165d2d273ed0772a355f07ab16"
   },
   {
