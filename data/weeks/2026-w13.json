@@ -242,7 +242,10 @@
    "away": "Cowboys",
    "home": "Seahawks",
    "kickoff": "2026-12-08T01:15:00Z",
-   "final": null,
+   "final": {
+    "away": 10,
+    "home": 36
+   },
    "odds_event_id": "0db4646c964ecdff19957373fe707546"
   }
  ],
