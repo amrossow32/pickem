@@ -1,7 +1,7 @@
 {
  "week": 13,
  "label": "Week 13",
- "status": "locked",
+ "status": "graded",
  "sample": false,
  "games": [
   {
@@ -831,7 +831,6 @@
   "raw_file": "data/raw/2026-w13-midnight.json",
   "note": "Picks loaded from the note after the midnight lock; games still to play use the midnight DraftKings snapshot, games already kicked off use the line as submitted."
  },
- "needs_review": [
-  "Nik: his note has both \"Cardinals +4.5\" and \"AZ +4.5\", the same pick twice. Only one is loaded; his sixth pick is missing until he clarifies."
- ]
+ "needs_review": [],
+ "note": "Nik's note listed Cardinals +4.5 twice (\"Cardinals +4.5\" and \"AZ +4.5\"); graded once, so he has 5 picks this week."
 }
