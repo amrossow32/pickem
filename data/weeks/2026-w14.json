@@ -3,12 +3,688 @@
   "label": "Week 14",
   "status": "locked",
   "sample": false,
-  "games": [],
-  "picks": [],
+  "games": [
+    {
+      "id": "w14g1",
+      "league": "NFL",
+      "away": "Falcons",
+      "home": "Browns",
+      "kickoff": "2026-12-13T18:00:00Z",
+      "final": {
+        "away": 13,
+        "home": 27
+      },
+      "odds_event_id": "f7fba6b1804e02292ee0ce4738484258"
+    },
+    {
+      "id": "w14g2",
+      "league": "NFL",
+      "away": "Buccaneers",
+      "home": "Ravens",
+      "kickoff": "2026-12-13T18:00:00Z",
+      "final": {
+        "away": 33,
+        "home": 32
+      },
+      "odds_event_id": "bec99e2f2b4c80e345731d69ee38d831"
+    },
+    {
+      "id": "w14g3",
+      "league": "NFL",
+      "away": "Saints",
+      "home": "Panthers",
+      "kickoff": "2026-12-13T18:00:00Z",
+      "final": {
+        "away": 35,
+        "home": 52
+      },
+      "odds_event_id": "dcc7b377d3b3ec990304612bbef47d3d"
+    },
+    {
+      "id": "w14g4",
+      "league": "NFL",
+      "away": "Bears",
+      "home": "Dolphins",
+      "kickoff": "2026-12-13T18:00:00Z",
+      "final": {
+        "away": 29,
+        "home": 23
+      },
+      "odds_event_id": "2c6added7199a59f1e9dae8492c29da4"
+    },
+    {
+      "id": "w14g5",
+      "league": "NFL",
+      "away": "Chiefs",
+      "home": "Bengals",
+      "kickoff": "2026-12-13T18:00:00Z",
+      "final": {
+        "away": 20,
+        "home": 30
+      },
+      "odds_event_id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0"
+    },
+    {
+      "id": "w14g6",
+      "league": "NFL",
+      "away": "Broncos",
+      "home": "Jets",
+      "kickoff": "2026-12-13T18:00:00Z",
+      "final": {
+        "away": 24,
+        "home": 22
+      },
+      "odds_event_id": "5185ace33aebc87d39074147940f2fa5"
+    },
+    {
+      "id": "w14g7",
+      "league": "NFL",
+      "away": "Titans",
+      "home": "Lions",
+      "kickoff": "2026-12-13T18:00:00Z",
+      "final": {
+        "away": 24,
+        "home": 31
+      },
+      "odds_event_id": "a31f461ccd92e1072f23ccfae281ae9a"
+    },
+    {
+      "id": "w14g8",
+      "league": "NFL",
+      "away": "Texans",
+      "home": "Commanders",
+      "kickoff": "2026-12-13T18:00:00Z",
+      "final": {
+        "away": 19,
+        "home": 22
+      },
+      "odds_event_id": "5dc9cb8fba610d682dc670ae4e7d59f3"
+    },
+    {
+      "id": "w14g9",
+      "league": "NFL",
+      "away": "Colts",
+      "home": "Eagles",
+      "kickoff": "2026-12-13T18:00:00Z",
+      "final": {
+        "away": 27,
+        "home": 0
+      },
+      "odds_event_id": "45203f985f8d1567ad19b0617dd267f8"
+    },
+    {
+      "id": "w14g10",
+      "league": "NFL",
+      "away": "Chargers",
+      "home": "Raiders",
+      "kickoff": "2026-12-13T21:05:00Z",
+      "final": {
+        "away": 41,
+        "home": 18
+      },
+      "odds_event_id": "484c491dc1dee090d740ba077b7d9709"
+    },
+    {
+      "id": "w14g11",
+      "league": "NFL",
+      "away": "Rams",
+      "home": "49ers",
+      "kickoff": "2026-12-13T21:25:00Z",
+      "final": {
+        "away": 12,
+        "home": 27
+      },
+      "odds_event_id": "6174916c7e2df8d1b80a88cfbd259d44"
+    },
+    {
+      "id": "w14g12",
+      "league": "NFL",
+      "away": "Giants",
+      "home": "Seahawks",
+      "kickoff": "2026-12-13T21:25:00Z",
+      "final": null,
+      "odds_event_id": "f5ab9d8455daf9e2a6c4c443fe0cd19f"
+    },
+    {
+      "id": "w14g13",
+      "league": "NFL",
+      "away": "Bills",
+      "home": "Packers",
+      "kickoff": "2026-12-14T01:20:00Z",
+      "final": null,
+      "odds_event_id": "c4877c048defcb80e0ab37c0688f37f6"
+    },
+    {
+      "id": "w14g14",
+      "league": "NFL",
+      "away": "Steelers",
+      "home": "Jaguars",
+      "kickoff": "2026-12-15T01:15:00Z",
+      "final": null,
+      "odds_event_id": "690e2ee2ed5f0875f7cbaecdc51373f5"
+    }
+  ],
+  "picks": [
+    {
+      "player": "tobin",
+      "game_id": "w14g6",
+      "market": "spread",
+      "team": "Broncos",
+      "side": "away",
+      "submitted_line": -2.5,
+      "submitted_at": null,
+      "official_line": -3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "tobin",
+      "game_id": "w14g4",
+      "market": "team_total",
+      "team": "Bears",
+      "side": "over",
+      "submitted_line": 27.5,
+      "submitted_at": null,
+      "official_line": 27.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": true,
+      "line_note": "No team-total line in the feed; graded at the line as submitted.",
+      "team_side": "away"
+    },
+    {
+      "player": "tobin",
+      "game_id": "w14g13",
+      "market": "team_total",
+      "team": "Packers",
+      "side": "over",
+      "submitted_line": 23.5,
+      "submitted_at": null,
+      "official_line": 23.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false,
+      "line_note": "No team-total line in the feed; graded at the line as submitted.",
+      "team_side": "home"
+    },
+    {
+      "player": "tobin",
+      "game_id": "w14g1",
+      "market": "spread",
+      "team": "Falcons",
+      "side": "away",
+      "submitted_line": 3.5,
+      "submitted_at": null,
+      "official_line": 3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "tobin",
+      "game_id": "w14g7",
+      "market": "total",
+      "team": null,
+      "side": "over",
+      "submitted_line": 54.5,
+      "submitted_at": null,
+      "official_line": 53.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "tobin",
+      "game_id": "w14g3",
+      "market": "spread",
+      "team": "Panthers",
+      "side": "home",
+      "submitted_line": -5.5,
+      "submitted_at": null,
+      "official_line": -5.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w14g5",
+      "market": "spread",
+      "team": "Chiefs",
+      "side": "away",
+      "submitted_line": -2.5,
+      "submitted_at": null,
+      "official_line": -2.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": true
+    },
+    {
+      "player": "tally",
+      "game_id": "w14g7",
+      "market": "total",
+      "team": null,
+      "side": "over",
+      "submitted_line": 53.5,
+      "submitted_at": null,
+      "official_line": 53.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w14g4",
+      "market": "spread",
+      "team": "Bears",
+      "side": "away",
+      "submitted_line": -15.5,
+      "submitted_at": null,
+      "official_line": -15.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w14g13",
+      "market": "spread",
+      "team": "Bills",
+      "side": "away",
+      "submitted_line": -2.5,
+      "submitted_at": null,
+      "official_line": -2.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w14g14",
+      "market": "spread",
+      "team": "Jaguars",
+      "side": "home",
+      "submitted_line": -6.5,
+      "submitted_at": null,
+      "official_line": -6.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w14g1",
+      "market": "spread",
+      "team": "Browns",
+      "side": "home",
+      "submitted_line": -3,
+      "submitted_at": null,
+      "official_line": -3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "g",
+      "game_id": "w14g1",
+      "market": "spread",
+      "team": "Browns",
+      "side": "home",
+      "submitted_line": -3,
+      "submitted_at": null,
+      "official_line": -3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "g",
+      "game_id": "w14g13",
+      "market": "total",
+      "team": null,
+      "side": "over",
+      "submitted_line": 50.5,
+      "submitted_at": null,
+      "official_line": 50.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "g",
+      "game_id": "w14g10",
+      "market": "spread",
+      "team": "Chargers",
+      "side": "away",
+      "submitted_line": 3,
+      "submitted_at": null,
+      "official_line": 3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "g",
+      "game_id": "w14g5",
+      "market": "spread",
+      "team": "Chiefs",
+      "side": "away",
+      "submitted_line": -2.5,
+      "submitted_at": null,
+      "official_line": -2.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "g",
+      "game_id": "w14g11",
+      "market": "spread",
+      "team": "49ers",
+      "side": "home",
+      "submitted_line": -5.5,
+      "submitted_at": null,
+      "official_line": -5.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "g",
+      "game_id": "w14g12",
+      "market": "spread",
+      "team": "Seahawks",
+      "side": "home",
+      "submitted_line": -9.5,
+      "submitted_at": null,
+      "official_line": -9.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "dan",
+      "game_id": "w14g11",
+      "market": "total",
+      "team": null,
+      "side": "under",
+      "submitted_line": 46.5,
+      "submitted_at": null,
+      "official_line": 46.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": true
+    },
+    {
+      "player": "dan",
+      "game_id": "w14g1",
+      "market": "spread",
+      "team": "Browns",
+      "side": "home",
+      "submitted_line": -3,
+      "submitted_at": null,
+      "official_line": -3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "dan",
+      "game_id": "w14g6",
+      "market": "spread",
+      "team": "Broncos",
+      "side": "away",
+      "submitted_line": -3,
+      "submitted_at": null,
+      "official_line": -3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "dan",
+      "game_id": "w14g5",
+      "market": "total",
+      "team": null,
+      "side": "under",
+      "submitted_line": 48.5,
+      "submitted_at": null,
+      "official_line": 48.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "dan",
+      "game_id": "w14g8",
+      "market": "spread",
+      "team": "Commanders",
+      "side": "home",
+      "submitted_line": 3,
+      "submitted_at": null,
+      "official_line": 3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "dan",
+      "game_id": "w14g13",
+      "market": "spread",
+      "team": "Bills",
+      "side": "away",
+      "submitted_line": -2.5,
+      "submitted_at": null,
+      "official_line": -2.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "nik",
+      "game_id": "w14g14",
+      "market": "spread",
+      "team": "Jaguars",
+      "side": "home",
+      "submitted_line": -6,
+      "submitted_at": null,
+      "official_line": -6.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "nik",
+      "game_id": "w14g11",
+      "market": "spread",
+      "team": "Rams",
+      "side": "away",
+      "submitted_line": 6,
+      "submitted_at": null,
+      "official_line": 5.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "nik",
+      "game_id": "w14g9",
+      "market": "spread",
+      "team": "Colts",
+      "side": "away",
+      "submitted_line": 3,
+      "submitted_at": null,
+      "official_line": 3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "nik",
+      "game_id": "w14g5",
+      "market": "spread",
+      "team": "Bengals",
+      "side": "home",
+      "submitted_line": 3,
+      "submitted_at": null,
+      "official_line": 2.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": true
+    },
+    {
+      "player": "nik",
+      "game_id": "w14g13",
+      "market": "total",
+      "team": null,
+      "side": "over",
+      "submitted_line": 48.5,
+      "submitted_at": null,
+      "official_line": 50.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "nik",
+      "game_id": "w14g8",
+      "market": "spread",
+      "team": "Commanders",
+      "side": "home",
+      "submitted_line": 3,
+      "submitted_at": null,
+      "official_line": 3.0,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "doe",
+      "game_id": "w14g6",
+      "market": "total",
+      "team": null,
+      "side": "under",
+      "submitted_line": 42.5,
+      "submitted_at": null,
+      "official_line": 42.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "doe",
+      "game_id": "w14g2",
+      "market": "spread",
+      "team": "Ravens",
+      "side": "home",
+      "submitted_line": -2.5,
+      "submitted_at": null,
+      "official_line": -2.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "doe",
+      "game_id": "w14g7",
+      "market": "total",
+      "team": null,
+      "side": "over",
+      "submitted_line": 53.5,
+      "submitted_at": null,
+      "official_line": 53.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "doe",
+      "game_id": "w14g14",
+      "market": "spread",
+      "team": "Jaguars",
+      "side": "home",
+      "submitted_line": -6.5,
+      "submitted_at": null,
+      "official_line": -6.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": true
+    },
+    {
+      "player": "doe",
+      "game_id": "w14g4",
+      "market": "team_total",
+      "team": "Bears",
+      "side": "over",
+      "submitted_line": 27.5,
+      "submitted_at": null,
+      "official_line": 27.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false,
+      "line_note": "No team-total line in the feed; graded at the line as submitted.",
+      "team_side": "away"
+    },
+    {
+      "player": "doe",
+      "game_id": "w14g3",
+      "market": "team_total",
+      "team": "Panthers",
+      "side": "over",
+      "submitted_line": 24.5,
+      "submitted_at": null,
+      "official_line": 24.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false,
+      "line_note": "No team-total line in the feed; graded at the line as submitted.",
+      "team_side": "home"
+    },
+    {
+      "player": "rossow",
+      "game_id": "w14g5",
+      "market": "spread",
+      "team": "Bengals",
+      "side": "home",
+      "submitted_line": 2.5,
+      "submitted_at": null,
+      "official_line": 2.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "rossow",
+      "game_id": "w14g4",
+      "market": "total",
+      "team": null,
+      "side": "over",
+      "submitted_line": 39.5,
+      "submitted_at": null,
+      "official_line": 40.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "rossow",
+      "game_id": "w14g9",
+      "market": "total",
+      "team": null,
+      "side": "under",
+      "submitted_line": 42.5,
+      "submitted_at": null,
+      "official_line": 42.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "rossow",
+      "game_id": "w14g2",
+      "market": "spread",
+      "team": "Buccaneers",
+      "side": "away",
+      "submitted_line": 2.5,
+      "submitted_at": null,
+      "official_line": 2.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "rossow",
+      "game_id": "w14g12",
+      "market": "spread",
+      "team": "Giants",
+      "side": "away",
+      "submitted_line": 9.5,
+      "submitted_at": null,
+      "official_line": 9.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    },
+    {
+      "player": "rossow",
+      "game_id": "w14g11",
+      "market": "spread",
+      "team": "49ers",
+      "side": "home",
+      "submitted_line": -5.5,
+      "submitted_at": null,
+      "official_line": -5.5,
+      "locked_at": "2026-12-12T08:06:03Z",
+      "lock": false
+    }
+  ],
   "line_source": {
     "book": "draftkings",
     "fetched_at": "2026-12-12T08:06:03Z",
     "raw_file": "data/raw/2026-w14-midnight.json",
-    "note": "Midnight snapshot saved before any picks were loaded; picks loaded later use it for games still to play."
-  }
+    "note": "Picks loaded from the note after the midnight lock; all picked games kicked off after the snapshot, so every line is the midnight DraftKings line."
+  },
+  "needs_review": [
+    "Rick has no picks in the Week 14 note; picks still to come or a missed week?"
+  ]
 }
