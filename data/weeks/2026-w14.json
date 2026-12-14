@@ -154,7 +154,10 @@
    "away": "Bills",
    "home": "Packers",
    "kickoff": "2026-12-14T01:20:00Z",
-   "final": null,
+   "final": {
+    "away": 40,
+    "home": 37
+   },
    "odds_event_id": "c4877c048defcb80e0ab37c0688f37f6"
   },
   {
