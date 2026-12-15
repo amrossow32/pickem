@@ -166,7 +166,10 @@
    "away": "Steelers",
    "home": "Jaguars",
    "kickoff": "2026-12-15T01:15:00Z",
-   "final": null,
+   "final": {
+    "away": 9,
+    "home": 27
+   },
    "odds_event_id": "690e2ee2ed5f0875f7cbaecdc51373f5"
   }
  ],
