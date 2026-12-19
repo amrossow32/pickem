@@ -147,6 +147,33 @@
       "kickoff": "2026-12-20T00:30:00Z",
       "final": null,
       "odds_event_id": "caa5491e80a29e45e2c769070ec1c5eb"
+    },
+    {
+      "id": "w15g17",
+      "league": "NFL",
+      "away": "Falcons",
+      "home": "Commanders",
+      "kickoff": "2026-12-20T18:00:00Z",
+      "final": null,
+      "odds_event_id": "5931eee49f5f2656a5344e1388a68816"
+    },
+    {
+      "id": "w15g18",
+      "league": "NCAAF",
+      "away": "Western Michigan",
+      "home": "Texas State",
+      "kickoff": "2026-12-21T19:30:00Z",
+      "final": null,
+      "odds_event_id": "be5b68d6fff3371df67b57000711f8ea"
+    },
+    {
+      "id": "w15g19",
+      "league": "NFL",
+      "away": "Broncos",
+      "home": "Raiders",
+      "kickoff": "2026-12-20T21:25:00Z",
+      "final": null,
+      "odds_event_id": "9f507007b9c0a7082c1471a5fa841336"
     }
   ],
   "picks": [
@@ -541,14 +568,208 @@
       "official_line": 4.5,
       "locked_at": "2026-12-19T08:06:14Z",
       "lock": false
+    },
+    {
+      "player": "tobin",
+      "game_id": "w15g16",
+      "market": "spread",
+      "team": "Texas Tech",
+      "side": "away",
+      "submitted_line": 7.5,
+      "submitted_at": null,
+      "official_line": 7.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "tobin",
+      "game_id": "w15g15",
+      "market": "spread_h1",
+      "team": "Texas",
+      "side": "home",
+      "submitted_line": -10.5,
+      "submitted_at": null,
+      "official_line": -10.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": true,
+      "line_note": "No first-half line in the feed; graded at the line as submitted."
+    },
+    {
+      "player": "tobin",
+      "game_id": "w15g9",
+      "market": "team_total",
+      "team": "Packers",
+      "side": "over",
+      "submitted_line": 27.5,
+      "submitted_at": null,
+      "official_line": 27.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false,
+      "line_note": "No team-total line in the feed; graded at the line as submitted.",
+      "team_side": "home"
+    },
+    {
+      "player": "tobin",
+      "game_id": "w15g11",
+      "market": "total",
+      "team": null,
+      "side": "over",
+      "submitted_line": 47.5,
+      "submitted_at": null,
+      "official_line": 48.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w15g11",
+      "market": "total",
+      "team": null,
+      "side": "over",
+      "submitted_line": 48.5,
+      "submitted_at": null,
+      "official_line": 48.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": true
+    },
+    {
+      "player": "tally",
+      "game_id": "w15g12",
+      "market": "spread",
+      "team": "Jets",
+      "side": "away",
+      "submitted_line": -5.5,
+      "submitted_at": null,
+      "official_line": -5.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w15g13",
+      "market": "spread",
+      "team": "Vikings",
+      "side": "home",
+      "submitted_line": -4.5,
+      "submitted_at": null,
+      "official_line": -4.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w15g8",
+      "market": "spread",
+      "team": "Giants",
+      "side": "home",
+      "submitted_line": -3,
+      "submitted_at": null,
+      "official_line": -3.0,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w15g5",
+      "market": "total",
+      "team": null,
+      "side": "over",
+      "submitted_line": 56.5,
+      "submitted_at": null,
+      "official_line": 56.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "tally",
+      "game_id": "w15g17",
+      "market": "spread",
+      "team": "Commanders",
+      "side": "home",
+      "submitted_line": -5.5,
+      "submitted_at": null,
+      "official_line": -5.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "rick",
+      "game_id": "w15g15",
+      "market": "spread",
+      "team": "Texas",
+      "side": "home",
+      "submitted_line": -17.5,
+      "submitted_at": null,
+      "official_line": -17.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "rick",
+      "game_id": "w15g16",
+      "market": "spread",
+      "team": "Texas Tech",
+      "side": "away",
+      "submitted_line": 7.5,
+      "submitted_at": null,
+      "official_line": 7.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "rick",
+      "game_id": "w15g18",
+      "market": "spread",
+      "team": "Western Michigan",
+      "side": "away",
+      "submitted_line": 13.5,
+      "submitted_at": null,
+      "official_line": 13.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "rick",
+      "game_id": "w15g7",
+      "market": "spread",
+      "team": "Bengals",
+      "side": "away",
+      "submitted_line": -3.5,
+      "submitted_at": null,
+      "official_line": -3.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": true
+    },
+    {
+      "player": "rick",
+      "game_id": "w15g10",
+      "market": "spread",
+      "team": "Jaguars",
+      "side": "away",
+      "submitted_line": 3.5,
+      "submitted_at": null,
+      "official_line": 3.5,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
+    },
+    {
+      "player": "rick",
+      "game_id": "w15g19",
+      "market": "spread",
+      "team": "Broncos",
+      "side": "away",
+      "submitted_line": -7,
+      "submitted_at": null,
+      "official_line": -7.0,
+      "locked_at": "2026-12-19T08:06:14Z",
+      "lock": false
     }
   ],
   "line_source": {
     "book": "draftkings",
     "fetched_at": "2026-12-19T08:06:14Z",
-    "raw_file": "data/raw/2026-w15-midnight.json"
+    "raw_file": "data/raw/2026-w15-midnight.json",
+    "note": "Tobin, Tally and Rick picks were on time but loaded after the snapshot; all graded at the midnight line."
   },
-  "needs_review": [
-    "Tobin has only 2 picks in the note; Tally and Rick have none. Late picks get the midnight line and no lock."
-  ]
+  "needs_review": []
 }
