@@ -516,7 +516,7 @@
       "submitted_at": null,
       "official_line": null,
       "locked_at": null,
-      "lock": false
+      "lock": true
     },
     {
       "player": "rossow",
@@ -545,7 +545,6 @@
   ],
   "line_source": null,
   "needs_review": [
-    "Tobin has only 2 picks in the note; Tally and Rick have none. Late picks get the midnight line and no lock.",
-    "Ross's picks have no lock marked."
+    "Tobin has only 2 picks in the note; Tally and Rick have none. Late picks get the midnight line and no lock."
   ]
 }
