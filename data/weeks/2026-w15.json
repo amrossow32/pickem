@@ -154,7 +154,10 @@
    "away": "Lions",
    "home": "Vikings",
    "kickoff": "2026-12-21T01:20:00Z",
-   "final": null,
+   "final": {
+    "away": 27,
+    "home": 24
+   },
    "odds_event_id": "b34897a0368d570291d44e176c0c2331"
   },
   {
