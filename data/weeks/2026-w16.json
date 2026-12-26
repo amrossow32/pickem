@@ -1,9 +1,14 @@
 {
   "week": 16,
   "label": "Week 16",
-  "status": "open",
+  "status": "locked",
   "sample": false,
   "games": [],
   "picks": [],
-  "line_source": null
+  "line_source": {
+    "book": "draftkings",
+    "fetched_at": "2026-12-26T08:01:17Z",
+    "raw_file": "data/raw/2026-w16-midnight.json",
+    "note": "Midnight snapshot saved before any picks were loaded; picks loaded later use it for games still to play."
+  }
 }
